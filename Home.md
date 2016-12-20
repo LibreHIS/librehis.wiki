@@ -1,1 +1,1 @@
-# Welcome to the librehis wiki!
+# Welcome to the LibreHIS wiki!
