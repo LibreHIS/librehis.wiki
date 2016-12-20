@@ -1,3 +1,18 @@
+## Microsoft SQL Server
+1. **Download and install latest SQL Server:**
+    
+    https://www.microsoft.com/en-us/sql-server/sql-server-downloads
+
+2. **Download and install latest SQL Server Management Studio:**
+
+    https://msdn.microsoft.com/library/mt238290.aspx
+
+3. **Setup database:**
+
+    3.1 Complete "Creating the openMAXIMS database.pdf" guide located in openMAXIMS/Source Library/database/
+
+    NOTE: instead of reference data script we use openmaxims_backup file.
+
 ## Apache Tomcat
 openMAXIMS.war constitutes the entire openMAXIMS application, containing all run-time dependencies.
 This can be deployed as a web application in Apache Tomcat in the standard manner.
