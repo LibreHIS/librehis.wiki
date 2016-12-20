@@ -1,3 +1,4 @@
+## Apache Tomcat
 openMAXIMS.war constitutes the entire openMAXIMS application, containing all run-time dependencies.
 This can be deployed as a web application in Apache Tomcat in the standart manner.
 
