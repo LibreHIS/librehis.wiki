@@ -30,6 +30,6 @@ This can be deployed as a web application in Apache Tomcat in the standart manne
 
     2.1 Go to tomcat_install_dir/bin/ and run Tomcat8.exe
 
-    Application should be accessible with address http://localhost:8080/openMAXIMS/
+    Application should be accessible via address http://localhost:8080/openMAXIMS/
 
 
