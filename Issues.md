@@ -1,0 +1,1 @@
+If you face issues with database (duplicating foreign keys), you need to truncate 2 tables: core_systemlog, appaudit. 
