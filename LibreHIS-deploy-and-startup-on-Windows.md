@@ -1,3 +1,5 @@
+First of all, choose which database are you going to use:
+
 ## Microsoft SQL Server
 1. **Download and install latest SQL Server:**
     
@@ -12,6 +14,17 @@
     3.1 Complete "Creating the openMAXIMS database.pdf" guide located in openMAXIMS/Source Library/database/
 
     NOTE: instead of reference data script we use openmaxims_backup file.
+
+## PostgreSQL
+1. **Download and install latest PostgreSQL:**
+    
+    https://www.postgresql.org/download/
+
+2. **Setup database:**
+
+    2.1 Get backup file of db from librehis/Source Library/database/
+    2.2 Open PgAdmin and create new database (e.g. openmaxims_train)
+    2.2 Restore backup via PgAdmin.
 
 ## Apache Tomcat
 openMAXIMS.war constitutes the entire openMAXIMS application, containing all run-time dependencies.
