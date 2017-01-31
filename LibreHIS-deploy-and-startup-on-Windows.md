@@ -22,7 +22,7 @@ First of all, choose which database are you going to use:
 
 2. **Setup database:**
 
-    2.1 Get backup file of db from librehis/Source Library/database/
+    2.1 Get backup file of db from librehis/Source Library/database/TODO/openmaxims_train_with_dirty_data.backup
 
     2.2 Open PgAdmin and create new database (e.g. openmaxims_train)
 
